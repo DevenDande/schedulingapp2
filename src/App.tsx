@@ -182,7 +182,7 @@ function LoginScreen({ onLogin }: { onLogin: (user: User) => void }) {
   return (
     <div className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
       <div className="bg-white rounded-lg shadow-md p-8 w-full max-w-md">
-        <h1 className="text-2xl font-bold text-gray-900 mb-6">Health App Login</h1>
+        <h1 className="text-2xl font-bold text-gray-900 mb-6">Scheduling App Login</h1>
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
             <label htmlFor="username" className="block text-sm font-medium text-gray-700 mb-1">
@@ -423,7 +423,7 @@ function Dashboard({ currentUser, onLogout }: { currentUser: User; onLogout: () 
       <header className="bg-white shadow-sm border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-            <h1 className="text-2xl font-bold text-gray-900">Health App</h1>
+            <h1 className="text-2xl font-bold text-gray-900">Scheduling App</h1>
             <div className="flex items-center gap-4">
               <button
                 onClick={handleResetAllStatuses}
